@@ -1,0 +1,46 @@
+    <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">What’s the key difference between your 'Standard Construction' and 'Standard Event' units?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Both are the same functional model, but they are part of two entirely separate fleets. Our construction units are workhorses for job sites. Our event units are reserved exclusively for parties, festivals, and other gatherings, ensuring they are maintained in a higher aesthetic condition, free from the paint, concrete, and scuffs of a worksite</p>
+                <h4 class="template4 palooma" style="font-size:large;">Can I schedule an extra cleaning service during my rental period?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Of course. For multi-day festivals or events where usage is higher than anticipated, you can absolutely schedule additional service calls. We recommend booking this in advance, but we will always do our best to accommodate last-minute requests to keep your units fresh.</p>
+                <h4 class="template4 palooma" style="font-size:large;">How do you service a portable toilet that is inside a fenced-in or secured area?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">This is a common situation for construction sites and special events. We simply require that you provide our service driver with access (e.g., a gate code or an on-site contact to open the gate) during the scheduled service window. We will coordinate these logistics with you when you place your order.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What information do you need from me to create an accurate price quote?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">To give you the most accurate porta potty rental price, we need three key pieces of information: the full delivery address, the type and number of units you require, and the exact start and end dates for your rental period.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Are your restroom trailers available for single-day rentals?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes, our luxury restroom trailers are very popular for single-day events like weddings and corporate functions. We recommend booking well in advance, especially for weekend dates during peak season, as they are in high demand.</p>
+                <div class="callalooma mx-auto"><a href="tel:801441-6223">Click Here To Call Us (801) 441-6223</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+    
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">States In USA</h2>
+        <div class="row">
+            aloomaidallfotter
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Most popular cities we serve</h2>
+        <div class="row">
+            aloomaidallfottecity
+        </div>
+        </section>
+    </div>
